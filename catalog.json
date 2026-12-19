@@ -80,6 +80,14 @@
     "path": "skills/video-editing/create-skill-from-timeline/SKILL.md"
   },
   {
+    "id": "fix-this-sentence",
+    "category": "video-editing",
+    "name": "fix-this-sentence",
+    "description": "Repair spoken dialogue in an open VoxStudio video project by regenerating the voice and replacing the original-language caption together. Use for \"fix this sentence\", correcting a misspoken line, or changing misheard or misread words or characters. If several cues match, ask the user to choose one or more before editing. AI Chat and MCP apply the replacement immediately; the editor sheet is a separate review flow.",
+    "sha": "a73d11c8dc0e",
+    "path": "skills/video-editing/fix-this-sentence/SKILL.md"
+  },
+  {
     "id": "motion-graphics",
     "category": "video-editing",
     "name": "motion-graphics",
