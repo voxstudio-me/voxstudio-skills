@@ -40,6 +40,22 @@
     "path": "skills/transcription/mcp-transcription/SKILL.md"
   },
   {
+    "id": "project-filing",
+    "category": "transcription",
+    "name": "project-filing",
+    "description": "File an imported video or post into a project from its title, description or short post text. Use when a YouTube or X link is added to VoxStudio and needs a project.",
+    "sha": "143292d005df",
+    "path": "skills/transcription/project-filing/SKILL.md"
+  },
+  {
+    "id": "project-naming",
+    "category": "transcription",
+    "name": "project-naming",
+    "description": "Naming rules for VoxStudio projects. Use when a new project is created automatically for imported content.",
+    "sha": "0a2248aeed36",
+    "path": "skills/transcription/project-naming/SKILL.md"
+  },
+  {
     "id": "caption-templates",
     "category": "video-editing",
     "name": "caption-templates",
